@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/Project-MONAI/tutorials,545,348
+/Project-MONAI/tutorials/blob/main/2d_classification/mednist_tutorial.ipynb,73,46
+/Project-MONAI/tutorials/blob/main/3d_segmentation/spleen_segmentation_3d.ipynb,67,40
+/Project-MONAI/tutorials/blob/main/3d_segmentation/brats_segmentation_3d.ipynb,63,42
+/Project-MONAI/tutorials/tree/main,47,35
+/Project-MONAI/tutorials/blob/main/3d_segmentation/swin_unetr_btcv_segmentation_3d.ipynb,46,21
+/Project-MONAI/tutorials/tree/main/3d_segmentation,43,33
+/Project-MONAI/tutorials/tree/main/3d_classification,43,23
+/Project-MONAI/tutorials/blob/main/3d_segmentation/swin_unetr_brats21_segmentation_3d.ipynb,41,27
+/Project-MONAI/tutorials/tree/main/auto3dseg,33,25
